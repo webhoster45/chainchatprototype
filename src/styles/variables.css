@@ -1,0 +1,8 @@
+:root {
+  --cc-blue: #3390ec;
+  --cc-blue-dark: #1c85d3;
+  --cc-bg: #ffffff;
+  --cc-glass: rgba(255, 255, 255, 0.6);
+  --cc-muted: #6b7280;
+  --cc-border: rgba(0, 0, 0, 0.08);
+}
